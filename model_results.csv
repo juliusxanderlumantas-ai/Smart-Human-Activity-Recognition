@@ -1,0 +1,4 @@
+Model,Split,Role,Samples,Accuracy,Precision,Recall,F1-score,Train time (s),Predict time (s)
+KNN (baseline),validation,selection,1801,0.9062,0.9096,0.9062,0.9049,0.1039,0.2887
+Random Forest,validation,selection,1801,0.9311,0.9384,0.9311,0.929,1.1691,0.0455
+Random Forest,test,final_test,2947,0.9257,0.927,0.9257,0.9255,1.6259,0.0459
